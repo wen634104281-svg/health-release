@@ -1,0 +1,10 @@
+﻿{
+    "versionCode":  56,
+    "versionName":  "5.2.1",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/wen634104281-svg/health-release@main/h3m8q5t1/apk/tinfeng-health-5.2.1.apk",
+    "size":  12615872,
+    "sha256":  "d575c4fba076c8265cebb0fa7d7ae7692764f7b377220edeccda9cefcba1163a",
+    "force":  false,
+    "changelog":  "1. 新增应用内检查更新：我的页底部「v5.2.1 · 点此检查更新」，启动时也会自动检查\n2. 更新包沿用原签名，可直接覆盖安装，数据不丢",
+    "releaseDate":  "2026-12-19"
+}
